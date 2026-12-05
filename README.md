@@ -44,17 +44,17 @@ This is updated every day, come back tomorrow for another great pick 👀
 
 <!-- favorite-game-box start -->
 ```
-Blue Prince
+No Man's Sky
 
-📅 Released April 10, 2024
-🏗️ Created by Dogubomb
-🕹️ Playable on PC, PlayStation 5, Xbox Series X|S
+📅 Released August 9, 2016
+🏗️ Created by Hello Games
+🕹️ Playable on PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S, Nintendo Switch
 
-Blue Prince is a puzzle-adventure game centered around exploring a mysterious,
-ever-changing mansion. Each room presents unique challenges, secrets, and
-narrative fragments that slowly reveal the story behind the estate. The game
-emphasizes atmosphere, clever environmental puzzles, and player curiosity,
-rewarding careful observation and experimentation.
+No Man's Sky is a science fiction exploration game set in a procedurally
+generated universe with billions of planets. Players can explore, trade, fight,
+and survive while uncovering the mysteries of the cosmos. Over time, extensive
+updates have expanded the game with base building, multiplayer, story content,
+and deep systems that transformed it into a rich and expansive space sandbox.
 ```
 <!-- Powered by https://github.com/torresflo/Favorite-Game-Box. -->
 <!-- favorite-game-box end -->
