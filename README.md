@@ -44,17 +44,17 @@ This is updated every day, come back tomorrow for another great pick 👀
 
 <!-- favorite-game-box start -->
 ```
-The Legend of Zelda: The Wind Waker
+Dishonored 2
 
-📅 Released March 24, 2003
-🏗️ Created by Nintendo
-🕹️ Playable on GameCube, Wii U
+📅 Released November 11, 2016
+🏗️ Created by Arkane Studios
+🕹️ Playable on PC, PlayStation 4, Xbox One
 
-The Legend of Zelda: The Wind Waker is a cel-shaded adventure game set in a vast
-oceanic world dotted with islands. Players control a young version of Link as he
-sails the seas, explores dungeons, and uncovers the fate of a flooded Hyrule.
-Initially divisive for its art style, the game is now widely praised for its
-expressive visuals, music, and sense of adventure.
+Dishonored 2 is a stealth-action game set in a richly detailed, steampunk-
+inspired world. Players can choose between two protagonists, each with unique
+supernatural abilities, and approach missions with freedom and creativity. The
+game emphasizes player choice, allowing for lethal or non-lethal solutions, and
+reacts dynamically to how the player shapes the world.
 ```
 <!-- Powered by https://github.com/torresflo/Favorite-Game-Box. -->
 <!-- favorite-game-box end -->
