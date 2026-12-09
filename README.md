@@ -65,7 +65,7 @@ reacts dynamically to how the player shapes the world.
 🎮 Recently played Steam games
 
 ```text
-🎮 Big Walk                          🕘 5 hours
+No recently played games 😢
 ```
 
 🎮 Steam playtime leaderboard
