@@ -66,7 +66,7 @@ the world.
 🎮 Recently played Steam games
 
 ```text
-No recently played games 😢
+🎮 Big Walk                          🕘 7 hours 19 minutes
 ```
 
 🎮 Steam playtime leaderboard
