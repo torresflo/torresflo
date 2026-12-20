@@ -44,17 +44,17 @@ This is updated every day, come back tomorrow for another great pick 👀
 
 <!-- favorite-game-box start -->
 ```
-Blue Prince
+Portal 2
 
-📅 Released April 10, 2024
-🏗️ Created by Dogubomb
-🕹️ Playable on PC, PlayStation 5, Xbox Series X|S
+📅 Released April 19, 2011
+🏗️ Created by Valve
+🕹️ Playable on PC, PlayStation 3, Xbox 360, Xbox One, Nintendo Switch
 
-Blue Prince is a puzzle-adventure game centered around exploring a mysterious,
-ever-changing mansion. Each room presents unique challenges, secrets, and
-narrative fragments that slowly reveal the story behind the estate. The game
-emphasizes atmosphere, clever environmental puzzles, and player curiosity,
-rewarding careful observation and experimentation.
+Portal 2 is a first-person puzzle game that challenges players to think
+spatially using a device that creates linked portals. Building on the original
+game, it introduces a longer campaign, new mechanics, and a memorable cast of
+characters, including the sarcastic AI GLaDOS. The game is widely praised for
+its clever level design, sharp humor, and engaging cooperative mode.
 ```
 <!-- Powered by https://github.com/torresflo/Favorite-Game-Box. -->
 <!-- favorite-game-box end -->
