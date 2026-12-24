@@ -44,17 +44,17 @@ This is updated every day, come back tomorrow for another great pick 👀
 
 <!-- favorite-game-box start -->
 ```
-Halo 3
+Titanfall 2
 
-📅 Released September 25, 2007
-🏗️ Created by Bungie
-🕹️ Playable on Xbox 360, Xbox One, Xbox Series X|S, PC
+📅 Released October 28, 2016
+🏗️ Created by Respawn Entertainment
+🕹️ Playable on PC, PlayStation 4, Xbox One
 
-Halo 3 concludes the original Halo trilogy, placing players once again in the
-role of the Master Chief as humanity fights for survival against the Covenant
-and the Flood. The game is known for its cinematic storytelling, refined
-gunplay, and expansive multiplayer modes. It became a cultural phenomenon thanks
-to its cooperative campaign, competitive online play, and robust Forge mode.
+Titanfall 2 combines fast-paced first-person shooter combat with fluid parkour
+movement and massive mech battles. Its single-player campaign is praised for
+inventive level design and the emotional bond between the pilot and their Titan,
+BT-7274. The multiplayer expands on the original with deeper customization and
+refined mechanics, making it a standout in the genre.
 ```
 <!-- Powered by https://github.com/torresflo/Favorite-Game-Box. -->
 <!-- favorite-game-box end -->
