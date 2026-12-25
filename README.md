@@ -65,7 +65,7 @@ refined mechanics, making it a standout in the genre.
 🎮 Recently played Steam games
 
 ```text
-🎮 Big Walk                          🕘 7 hours 19 minutes
+No recently played games 😢
 ```
 
 🎮 Steam playtime leaderboard
